@@ -1,0 +1,14 @@
+
+{
+  "name": "pvp-vps-deploy-bot",
+  "version": "1.0.0",
+  "description": "PVP VPS Discord Bot",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.19.3",
+    "dotenv": "^16.4.7"
+  }
+}
