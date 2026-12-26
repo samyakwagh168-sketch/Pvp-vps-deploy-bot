@@ -4,7 +4,8 @@
   "version": "1.0.0",
   "description": "PVP VPS Discord Bot",
   "main": "index.js",
-  "scripts": {
+  "scripts": {"deploy": "node deploy-commands.js",
+"start": "node index.js"
     "start": "node index.js"
   },
   "dependencies": {
